@@ -17,15 +17,24 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wdth,wght,GRAD@8..144,25..151,100..1000,-200..150&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap">
+<link rel="stylesheet" href="/bar/khws-bar.css">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 </head>
 <body class="lfs3-noise">
 
+  <div class="khws-bar" data-khws-bar>
+    <div class="khws-bar-inner"></div>
+  </div>
+
+
   <header class="topbar">
     <div class="topbar-left">
-      <a class="brand" href="#top" aria-label="LFS3">
-        <span class="brand-logo">LF<b>S3</b></span>
-      </a>
+      <div class="khws-switch" data-khws-switch>
+        <button class="khws-switch-btn" type="button" aria-haspopup="menu" aria-expanded="false" aria-label="Switch site">
+          <span>Git LFS3</span>
+          <svg class="khws-switch-chevrons" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 15 5 5 5-5"/><path d="m7 9 5-5 5 5"/></svg>
+        </button>
+      </div>
     </div>
     <nav class="topbar-right">
       <a class="topbar-link only-wide" href="#how-it-works">How it works</a>
@@ -292,5 +301,6 @@
   </footer>
 
   <script src="index.js"></script>
+  <script src="/bar/khws-bar.js"></script>
 </body>
 </html>
